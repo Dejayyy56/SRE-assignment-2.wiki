@@ -1,1 +1,11 @@
-Welcome to the SRE-assignment-2 wiki!
+# **Welcome to the SRE-assignment-2 wiki!**
+
+# **Technical information of the Apache/airflow repo is in the link given below**
+
+
+
+
+**# General characteristics of the project are  in the link which is given below **
+
+
+

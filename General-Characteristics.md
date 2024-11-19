@@ -1,4 +1,4 @@
-# General Characteristics
+# General Characteristics of the project is given below
 
 * **Name of the Repository** apache/airflow
 * **Commit Number** 26769 commits

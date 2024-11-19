@@ -1,7 +1,7 @@
 # General Characteristics
 
 * **Name of the Repository** apache/airflow
-* **Commit Number ** 26769 commits
+* **Commit Number** 26769 commits
 * **Last Commit** 12 hours ago ( Nov 18, 2024)
 * **License**   Apache-2.0 license
 * **Branches**  92

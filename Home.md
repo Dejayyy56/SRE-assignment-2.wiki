@@ -5,7 +5,7 @@
 
 
 
-**# General characteristics of the project are  in the link which is given below **
+# **General characteristics of the project are  in the link which is given below **
 
 
 
